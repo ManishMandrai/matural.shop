@@ -20,7 +20,7 @@ import { Toaster } from "react-hot-toast";
 // In your App.jsx or routing file
 // import OrderDetails from "./pages/OrderDetails";
 import Privacy from "./pages/Privacy";
-import TnC from "./pages/Tnc";
+// import TnC from "./pages/Tnc";
 import ScrollToTop from "./components/ScrollToTop";
 import "react-toastify/dist/ReactToastify.css";
 
@@ -57,7 +57,7 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/privacy" element={<Privacy />} />
-        <Route path="/tnc" element={<TnC />} />
+        {/* <Route path="/tnc" element={<TnC />} /> */}
         <Route path="/collection" element={<Collection />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
