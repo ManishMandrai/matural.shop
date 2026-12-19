@@ -5,7 +5,7 @@ import BestSeller from "../components/BestSeller";
 import OurPolicy from "../components/OurPolicy";
 import NewsletterBox from "../components/NewsletterBox";
 // import Category from "../components/Category";
-import Matural from "../components/matural";
+import Matural from "../components/Matural";
 // import EarlyBird from "../components/EarlyBird";
 // import OfferPopup from "../components/OfferPopup";
 import Review from "../components/Review";
