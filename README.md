@@ -1,126 +1,101 @@
-# Matural — E-commerce Store
+<div align="center">
 
-A modern, responsive e-commerce storefront built with React. Matural brings a clean shopping experience with product discovery, cart management, user authentication, and a streamlined checkout flow.
+# 🛒 Matural
 
-## Overview
+### A full-stack e-commerce store, live with real customers.
+**1,000+ monthly users · Lighthouse SEO 72 → 91 · Razorpay payments**
 
-Matural is an online shopping platform designed to deliver a smooth and intuitive shopping experience across desktop and mobile devices.
+[![Live Store](https://img.shields.io/badge/🛍️_Live_Store-matural.shop-16a34a?style=for-the-badge)](https://matural.shop/)
+[![Vercel](https://img.shields.io/badge/Vercel_URL-maturalshop.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://maturalshop.vercel.app/)
 
-## Features
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
 
-- **Responsive UI** — Mobile-first design that works across screen sizes.
-- **Product Catalog** — Browse products and explore product details.
-- **Shopping Cart** — Add, remove, and manage cart items.
-- **User Authentication** — User registration and login.
-- **Checkout** — Streamlined order placement experience.
-- **Order Management** — View and manage customer orders.
-- **Payment Integration** — Razorpay payment integration.
-- **Product Reviews** — Customer ratings and reviews.
+</div>
 
-## Tech Stack
+---
 
-- React
-- Vite
-- JavaScript
-- Tailwind CSS
-- React Router
-- Axios
-- React Icons
+## 🛍️ E-commerce Features
 
-## Project Structure
+| Area | What's included |
+|---|---|
+| **🔎 Shopping** | Product catalog, product detail pages, responsive mobile-first layouts |
+| **🧺 Cart** | Add, remove and manage items, with cart state kept across the shopping flow |
+| **👤 Accounts** | User registration and login with JWT authentication |
+| **💳 Checkout & Payments** | Streamlined checkout with Razorpay payment integration |
+| **📦 Orders** | Order placement, plus customers can view and manage their orders |
+| **⭐ Reviews** | Customer ratings and reviews on products |
+| **🚀 Performance & SEO** | Lighthouse SEO raised from 72 to 91, with LCP and CLS optimized |
 
-```text
-frontend/
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── pages/
-│   ├── context/
-│   └── ...
-├── index.html
-├── package.json
-└── vite.config.js
+---
+
+## 🧠 Tech Stack
+
+| Layer | Tools |
+|---|---|
+| **Frontend** | React · Vite · JavaScript · Tailwind CSS · React Router · Axios · React Icons |
+| **Backend** | Node.js · Express (separate repo) |
+| **Database** | MongoDB |
+| **Auth** | JWT |
+| **Payments** | Razorpay |
+| **Media** | Cloudinary |
+| **Hosting** | Vercel |
+
+```
+Browser ─► React (Vite) ─► Axios ─► Express API ─► MongoDB
+                                        ├─► Razorpay (payments)
+                                        └─► Cloudinary (images)
 ```
 
-## Getting Started
+---
 
-### Prerequisites
+## 🚀 Run Locally
 
-- Node.js (v18 or later)
-- npm
-
-### Installation
-
-Clone the repository:
+**Needs:** Node.js 18+ and npm. This repo is the **frontend**, so run the backend separately.
 
 ```bash
 git clone https://github.com/ManishMandrai/frontend.git
 cd frontend
-```
-
-Install dependencies:
-
-```bash
 npm install
 ```
 
-### Environment Variables
-
-Create a `.env` file in the project root:
+Create `.env`:
 
 ```env
 VITE_BACKEND_URL=http://localhost:4000
 ```
 
-Use the variable name expected by your existing API configuration if it differs.
-
-### Run Locally
-
 ```bash
-npm run dev
+npm run dev        # http://localhost:5173
+npm run build      # production build -> dist/
+npm run preview    # preview the build
 ```
 
-Open `http://localhost:5173` in your browser.
+## ☁️ Deploy
 
-### Production Build
+Deploys on Vercel with the **Vite** preset: build command `npm run build`, output directory `dist`. Set `VITE_BACKEND_URL` to your production API in Vercel's environment variables.
 
-```bash
-npm run build
+## 📁 Structure
+
 ```
-
-Preview the production build:
-
-```bash
-npm run preview
+frontend/
+├── public/
+└── src/
+    ├── assets/
+    ├── components/
+    ├── pages/
+    └── context/
 ```
-
-## Backend
-
-The frontend communicates with a separate Node.js and Express backend.
-
-Backend repository and deployment details can be configured independently.
-
-## Deployment
-
-The frontend is configured for deployment on [Vercel](https://vercel.com).
-
-Recommended build settings:
-
-| Setting | Value |
-|---|---|
-| Framework | Vite |
-| Build Command | `npm run build` |
-| Output Directory | `dist` |
-
-Configure the production backend URL through Vercel Environment Variables.
-
-## Author
-
-**Manish Kumar**
-
-- GitHub: [@ManishMandrai](https://github.com/ManishMandrai)
 
 ---
 
-Built with React and a passion for creating better shopping experiences.
+<div align="center">
+
+Built by **Manish Kumar** · [Portfolio](https://devmanishhh.vercel.app/) · [GitHub](https://github.com/ManishMandrai) · [LinkedIn](https://www.linkedin.com/in/manish-mandrai/)
+
+</div>
